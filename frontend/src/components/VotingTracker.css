@@ -1,0 +1,18 @@
+.tracker-box { max-width: 750px; margin: 0 auto; }
+.tracker-progress-bar { margin-bottom: var(--space-xl); }
+.tracker-progress-bar p { font-size: 0.9rem; font-weight: 500; margin-bottom: var(--space-sm); color: var(--gold); }
+.tracker-steps { display: flex; flex-direction: column; gap: var(--space-md); }
+.tracker-step { transition: all var(--transition-base); }
+.tracker-step--done { border-color: rgba(74,222,128,0.3); background: rgba(74,222,128,0.03); }
+.tracker-step-header { display: flex; align-items: flex-start; gap: var(--space-md); }
+.tracker-step-icon { font-size: 1.8rem; flex-shrink: 0; }
+.tracker-step-info { flex: 1; }
+.tracker-step-info h4 { font-family: var(--font-body); font-size: 1rem; margin-bottom: var(--space-xs); }
+.tracker-step-info p { font-size: 0.85rem; }
+.tracker-step-details { margin-top: var(--space-md); padding-top: var(--space-md); border-top: 1px solid var(--border-light); }
+.tracker-howto { font-size: 0.85rem; margin-bottom: var(--space-sm); }
+.tracker-link { font-size: 0.85rem; }
+@media (max-width: 768px) {
+  .tracker-step-header { flex-direction: column; align-items: stretch; }
+  .tracker-step-header .btn { align-self: flex-start; }
+}

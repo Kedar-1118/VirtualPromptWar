@@ -1,0 +1,37 @@
+.learn-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-xl); }
+.learn-card {
+  text-align: center; cursor: pointer; border-top: 3px solid var(--gold);
+  display: flex; flex-direction: column; align-items: center; gap: var(--space-md);
+}
+.learn-card-icon { font-size: 2.5rem; }
+.learn-card h3 { font-size: 1.1rem; }
+.learn-card-progress { font-size: 0.8rem; color: var(--text-dim); }
+.learn-track-header {
+  display: flex; flex-direction: column; align-items: center; gap: var(--space-md);
+  margin: var(--space-xl) 0;
+}
+.learn-track-icon { font-size: 3rem; }
+.learn-track-progress { font-size: 0.8rem; color: var(--text-dim); }
+.learn-step-nav {
+  display: flex; justify-content: center; gap: var(--space-sm); margin-bottom: var(--space-xl); flex-wrap: wrap;
+}
+.learn-step-dot {
+  width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--border-light);
+  background: var(--bg-surface); color: var(--text-dim); font-size: 0.75rem; font-weight: 600;
+  cursor: pointer; transition: all var(--transition-fast); display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-body);
+}
+.learn-step-dot--active { border-color: var(--gold); color: var(--gold); background: rgba(201,168,76,0.1); }
+.learn-step-dot--done { background: var(--gold); color: var(--bg-deep); border-color: var(--gold); }
+.learn-step-card {
+  max-width: 700px; margin: 0 auto; text-align: center; animation: fadeInUp 0.3s ease;
+}
+.learn-step-icon { font-size: 3rem; display: block; margin-bottom: var(--space-md); }
+.learn-step-card h3 { margin-bottom: var(--space-lg); }
+.learn-step-content { font-size: 0.95rem; line-height: 1.8; text-align: left; margin-bottom: var(--space-lg); }
+.learn-funfact {
+  background: rgba(201,168,76,0.08); border: 1px solid rgba(201,168,76,0.15);
+  border-radius: var(--radius-md); padding: var(--space-md); font-size: 0.85rem;
+  color: var(--text-muted); margin-bottom: var(--space-lg); text-align: left;
+}
+.learn-step-actions { display: flex; justify-content: space-between; }

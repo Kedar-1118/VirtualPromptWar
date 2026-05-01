@@ -1,0 +1,53 @@
+.timeline { position: relative; padding-left: 40px; margin-top: var(--space-2xl); }
+.timeline__line {
+  position: absolute; left: 18px; top: 0; bottom: 0; width: 2px;
+  background: linear-gradient(to bottom, var(--gold-dark), var(--gold), var(--gold-dark));
+  opacity: 0.3;
+}
+.timeline__item { position: relative; margin-bottom: var(--space-xl); }
+.timeline__marker {
+  position: absolute; left: -40px; top: 20px;
+  width: 36px; height: 36px; border-radius: 50%;
+  background: var(--bg-deep); border: 2px solid var(--gold);
+  display: flex; align-items: center; justify-content: center; z-index: 2;
+}
+.timeline__icon { font-size: 1rem; }
+.timeline__card { cursor: pointer; }
+.timeline__header {
+  display: flex; align-items: center; gap: var(--space-sm); flex-wrap: wrap; margin-bottom: var(--space-sm);
+}
+.timeline__phase-num {
+  font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;
+  color: var(--gold); opacity: 0.7;
+}
+.timeline__title { flex: 1; font-size: 1.15rem; margin: 0; }
+.timeline__expand-icon {
+  font-size: 1.2rem; color: var(--gold); font-weight: 700;
+  transition: transform var(--transition-base);
+}
+.timeline__desc { font-size: 0.9rem; line-height: 1.6; }
+.timeline__details {
+  margin-top: var(--space-lg); padding-top: var(--space-lg);
+  border-top: 1px solid var(--border-light); animation: fadeInUp 0.3s ease;
+}
+.timeline__detail-group { margin-bottom: var(--space-lg); }
+.timeline__detail-group h4 { font-family: var(--font-body); font-size: 0.85rem; margin-bottom: var(--space-sm); color: var(--gold); }
+.timeline__detail-group ul { list-style: none; padding: 0; }
+.timeline__detail-group li {
+  font-size: 0.85rem; color: var(--text-muted); padding: 0.3rem 0 0.3rem 1rem;
+  position: relative;
+}
+.timeline__detail-group li::before { content: '→'; position: absolute; left: 0; color: var(--gold-dark); }
+.timeline__article { font-size: 0.85rem; color: var(--text-muted); font-style: italic; }
+.timeline__funfact {
+  background: rgba(201, 168, 76, 0.08); border: 1px solid rgba(201, 168, 76, 0.15);
+  border-radius: var(--radius-md); padding: var(--space-md); margin-bottom: var(--space-lg);
+  font-size: 0.85rem; color: var(--text-muted);
+}
+.timeline__funfact strong { color: var(--gold); }
+
+@media (max-width: 768px) {
+  .timeline { padding-left: 30px; }
+  .timeline__marker { left: -30px; width: 28px; height: 28px; }
+  .timeline__icon { font-size: 0.8rem; }
+}
