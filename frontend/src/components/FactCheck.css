@@ -1,0 +1,13 @@
+.factcheck-box { max-width: 700px; margin: 0 auto; }
+.factcheck-input-row { display: flex; gap: var(--space-sm); margin-bottom: var(--space-md); }
+.factcheck-input-row .input { flex: 1; }
+.factcheck-examples { display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: center; margin-bottom: var(--space-lg); }
+.factcheck-examples span { font-size: 0.8rem; color: var(--text-dim); }
+.factcheck-result { animation: fadeInUp 0.4s ease; margin-top: var(--space-xl); }
+.factcheck-verdict-row { display: flex; gap: var(--space-sm); margin-bottom: var(--space-md); flex-wrap: wrap; }
+.factcheck-verdict-badge { font-size: 0.85rem; padding: 0.4rem 1rem; }
+.factcheck-claim { font-style: italic; color: var(--text-muted); margin-bottom: var(--space-lg); font-size: 0.95rem; }
+.factcheck-detail { margin-bottom: var(--space-lg); }
+.factcheck-detail h4 { font-family: var(--font-body); font-size: 0.85rem; color: var(--gold); margin-bottom: var(--space-xs); }
+.factcheck-detail p { font-size: 0.9rem; line-height: 1.7; }
+@media (max-width: 768px) { .factcheck-input-row { flex-direction: column; } }

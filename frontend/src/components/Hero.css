@@ -1,0 +1,48 @@
+.hero {
+  min-height: 90vh; display: flex; align-items: center; position: relative;
+  padding-top: calc(var(--header-height) + var(--space-2xl));
+  overflow: hidden;
+}
+.hero__bg { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.hero__ballot {
+  position: absolute; font-size: 2rem; opacity: 0.04;
+  animation: float 8s ease-in-out infinite;
+}
+.hero__ballot--0 { top: 15%; left: 10%; animation-delay: 0s; }
+.hero__ballot--1 { top: 30%; right: 15%; animation-delay: 1.5s; font-size: 2.5rem; }
+.hero__ballot--2 { bottom: 20%; left: 20%; animation-delay: 3s; }
+.hero__ballot--3 { top: 50%; right: 8%; animation-delay: 4s; font-size: 1.5rem; }
+.hero__ballot--4 { bottom: 30%; right: 30%; animation-delay: 2s; }
+.hero__ballot--5 { top: 10%; left: 50%; animation-delay: 5s; font-size: 1.8rem; }
+.hero__content { text-align: center; position: relative; z-index: 1; }
+.hero__greeting {
+  font-size: 0.9rem; color: var(--gold); margin-bottom: var(--space-md);
+  font-weight: 500;
+}
+.hero__headline {
+  font-size: clamp(2.2rem, 6vw, 4rem); margin-bottom: var(--space-lg);
+  background: linear-gradient(135deg, var(--text) 0%, var(--gold) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero__subheadline {
+  font-size: clamp(1rem, 2.5vw, 1.3rem); color: var(--text-muted);
+  max-width: 550px; margin: 0 auto var(--space-2xl);
+}
+.hero__ctas {
+  display: flex; justify-content: center; gap: var(--space-lg);
+  flex-wrap: wrap;
+}
+.hero__cta {
+  display: flex; flex-direction: column; align-items: center; gap: var(--space-md);
+  padding: var(--space-xl) var(--space-2xl); text-decoration: none; min-width: 180px;
+  cursor: pointer;
+}
+.hero__cta-icon { font-size: 2.5rem; }
+.hero__cta-label { font-weight: 600; color: var(--text); font-size: 0.95rem; }
+
+@media (max-width: 768px) {
+  .hero { min-height: 80vh; }
+  .hero__ctas { flex-direction: column; align-items: center; }
+  .hero__cta { width: 100%; max-width: 300px; flex-direction: row; padding: var(--space-lg); }
+}

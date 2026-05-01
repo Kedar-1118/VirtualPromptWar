@@ -1,0 +1,32 @@
+.settings-overlay {
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(4px);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 1000; animation: fadeIn 0.2s ease;
+}
+.settings-modal {
+  background: var(--bg-surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); width: 90%; max-width: 480px;
+  max-height: 85vh; overflow-y: auto; animation: scaleIn 0.3s ease;
+}
+.settings-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: var(--space-lg) var(--space-xl); border-bottom: 1px solid var(--border-light);
+}
+.settings-header h3 { font-size: 1.3rem; }
+.settings-close {
+  background: none; border: none; color: var(--text-muted); font-size: 1.2rem;
+  cursor: pointer; padding: 0.25rem 0.5rem; border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+.settings-close:hover { color: var(--text); background: rgba(255,255,255,0.05); }
+.settings-section {
+  padding: var(--space-lg) var(--space-xl); border-bottom: 1px solid var(--border-light);
+}
+.settings-section:last-child { border-bottom: none; }
+.settings-section h4 { font-family: var(--font-body); font-size: 0.95rem; margin-bottom: var(--space-sm); color: var(--gold); }
+.settings-desc { font-size: 0.85rem; margin-bottom: var(--space-md); }
+.settings-api-status { margin-bottom: var(--space-md); font-size: 0.85rem; display: flex; align-items: center; gap: var(--space-sm); }
+.settings-api-form { display: flex; gap: var(--space-sm); }
+.settings-api-form .input { flex: 1; font-size: 0.85rem; }
+.settings-message { font-size: 0.8rem; margin-top: var(--space-sm); }
