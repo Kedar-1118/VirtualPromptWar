@@ -1,0 +1,39 @@
+export const quizQuestions = [
+  // BASIC (5 questions)
+  { id: 1, difficulty: 'basic', question: 'What is the minimum age to vote in Indian elections?', options: ['16 years', '18 years', '21 years', '25 years'], correct: 1, explanation: 'The 61st Amendment Act of 1988 reduced the voting age from 21 to 18 years. Article 326 of the Constitution provides for elections on the basis of adult suffrage.' },
+  { id: 2, difficulty: 'basic', question: 'Which body conducts elections in India?', options: ['Supreme Court', 'Parliament', 'Election Commission of India', 'President of India'], correct: 2, explanation: 'The Election Commission of India (ECI), established under Article 324 of the Constitution, is an autonomous constitutional authority responsible for administering all elections.' },
+  { id: 3, difficulty: 'basic', question: 'What does EVM stand for?', options: ['Electronic Validation Machine', 'Electronic Voting Machine', 'Electoral Verification Module', 'Electronic Vote Manager'], correct: 1, explanation: 'EVM stands for Electronic Voting Machine. India shifted from paper ballots to EVMs, with complete adoption by 2004 general elections.' },
+  { id: 4, difficulty: 'basic', question: 'What is NOTA?', options: ['A political party', 'None Of The Above — option to reject all candidates', 'National Organization for Transparent Administration', 'A type of ballot paper'], correct: 1, explanation: 'NOTA (None Of The Above) was introduced in 2013 after the Supreme Court ruling in PUCL v. Union of India. It allows voters to express disapproval of all candidates.' },
+  { id: 5, difficulty: 'basic', question: 'How many seats are in the Lok Sabha?', options: ['245', '435', '543', '552'], correct: 2, explanation: 'Lok Sabha has 543 elected seats. Additionally, the President can nominate 2 members from the Anglo-Indian community (though this provision expired in 2020 with the 104th Amendment).' },
+
+  // INTERMEDIATE (5 questions)
+  { id: 6, difficulty: 'intermediate', question: 'What is the Model Code of Conduct (MCC)?', options: ['A law passed by Parliament', 'Guidelines by ECI for parties/candidates during elections', 'Rules for counting votes', 'Code of conduct for government employees'], correct: 1, explanation: 'MCC is a set of guidelines issued by ECI that comes into force from the date of election announcement. It is not a statutory law but is enforced through the executive powers of ECI under Article 324.' },
+  { id: 7, difficulty: 'intermediate', question: 'What is VVPAT and why is it important?', options: ['A voter registration form', 'A paper trail that lets voters verify their EVM vote', 'A mobile app for election results', 'A security seal for EVMs'], correct: 1, explanation: 'Voter Verifiable Paper Audit Trail (VVPAT) prints a slip showing the voted candidate, visible for 7 seconds. It was mandated by the Supreme Court in 2013 to ensure EVM transparency.' },
+  { id: 8, difficulty: 'intermediate', question: 'What is the maximum election expenditure limit for a Lok Sabha candidate (2024)?', options: ['₹25 lakh', '₹40 lakh', '₹70 lakh', '₹95 lakh'], correct: 3, explanation: 'ECI revised the expenditure limit to ₹95 lakh for Lok Sabha and ₹40 lakh for State Assembly candidates in 2022. Exceeding this limit can lead to disqualification.' },
+  { id: 9, difficulty: 'intermediate', question: 'Which constitutional articles deal with elections in India?', options: ['Articles 1-10', 'Articles 124-147', 'Articles 324-329', 'Articles 352-360'], correct: 2, explanation: 'Articles 324-329 of Part XV of the Constitution deal with elections. Article 324 establishes ECI, 325 deals with electoral rolls, 326 with adult suffrage, 327-328 with Parliament/Legislature powers, and 329 bars court interference.' },
+  { id: 10, difficulty: 'intermediate', question: 'How long is the "silence period" before polling day?', options: ['12 hours', '24 hours', '48 hours', '72 hours'], correct: 2, explanation: 'Campaigning must stop 48 hours before the polling date (Section 126 of RPA 1951). This silence period allows voters to make their decision without influence.' },
+
+  // ADVANCED (5 questions)
+  { id: 11, difficulty: 'advanced', question: 'Under which section of RPA 1951 can a candidate be disqualified for corrupt practices?', options: ['Section 8', 'Section 100', 'Section 123', 'Section 144'], correct: 2, explanation: 'Section 123 of Representation of the People Act 1951 defines corrupt practices including bribery, undue influence, appeal to religion/caste, and use of national symbols. Section 100 deals with grounds for declaring election void.' },
+  { id: 12, difficulty: 'advanced', question: 'How many VVPAT slips are physically verified per constituency?', options: ['1 booth', '3 booths', '5 booths', 'All booths'], correct: 2, explanation: 'After the Supreme Court order in 2019 (N. Chandrababu Naidu case), ECI must verify VVPAT paper slips of 5 randomly selected polling stations per Assembly constituency.' },
+  { id: 13, difficulty: 'advanced', question: 'What is the security deposit for an independent candidate in Assembly elections (General category)?', options: ['₹5,000', '₹10,000', '₹15,000', '₹25,000'], correct: 1, explanation: 'The security deposit is ₹10,000 for Assembly and ₹25,000 for Lok Sabha elections. SC/ST candidates pay half. The deposit is forfeited if the candidate fails to secure 1/6th of total valid votes.' },
+  { id: 14, difficulty: 'advanced', question: 'Which body is responsible for delimitation of constituencies in India?', options: ['ECI directly', 'Parliament', 'Delimitation Commission', 'Supreme Court'], correct: 2, explanation: 'The Delimitation Commission, set up under the Delimitation Act, draws boundaries of constituencies. The last full delimitation (except J&K) was based on the 2001 Census. A new delimitation is expected after the 2031 Census.' },
+  { id: 15, difficulty: 'advanced', question: 'What happens if a candidate wins but is later found to have filed a false affidavit?', options: ['Nothing — affidavit is optional', 'Fine of ₹1,000 only', 'Imprisonment up to 6 months or fine or both', 'Automatic lifetime ban'], correct: 2, explanation: 'Under Section 125A of RPA 1951 (amended in 2002), filing a false affidavit is punishable with imprisonment up to 6 months, or fine, or both. The Supreme Court in Resurgence India v. ECI (2014) emphasized strict enforcement.' },
+  { id: 16, difficulty: 'basic', question: 'Which finger is marked with indelible ink during voting?', options: ['Right thumb', 'Left index finger', 'Right index finger', 'Left thumb'], correct: 1, explanation: 'Indelible ink is applied on the left index finger of voters. The ink contains silver nitrate and is manufactured exclusively by Mysore Paints and Varnish Limited since 1962.' },
+  { id: 17, difficulty: 'intermediate', question: 'Can an NRI (Non-Resident Indian) vote in Indian elections?', options: ['No, NRIs cannot vote', 'Yes, but only by postal ballot', 'Yes, they must vote in person at their registered constituency', 'Yes, through online voting'], correct: 2, explanation: 'NRIs can vote in person at their registered polling station (Representation of the People Amendment Act, 2010). A postal ballot facility for NRIs was proposed but not yet fully implemented as of 2024.' },
+];
+
+// Utility: select N random questions with balanced difficulty
+export const selectQuizQuestions = (count = 12) => {
+  const basic = quizQuestions.filter(q => q.difficulty === 'basic');
+  const intermediate = quizQuestions.filter(q => q.difficulty === 'intermediate');
+  const advanced = quizQuestions.filter(q => q.difficulty === 'advanced');
+
+  const shuffle = (arr) => [...arr].sort(() => Math.random() - 0.5);
+
+  return [
+    ...shuffle(basic).slice(0, 4),
+    ...shuffle(intermediate).slice(0, 4),
+    ...shuffle(advanced).slice(0, 4),
+  ].slice(0, count);
+};
